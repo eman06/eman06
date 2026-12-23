@@ -6,7 +6,7 @@
 ---
 
 ### About Me
-I am a 6th-semester Computer Science student focused on Computer Vision, Agentic AI and Cloud infrastructures supporting such intrests. I enjoy building efficient solutions and am eager to further explore and collaborate in tech that has value.
+I am a final year Computer Science student focused on Computer Vision, Agentic AI and Cloud infrastructures supporting such interests. I enjoy building efficient solutions and am eager to further explore and collaborate in tech that has value.
 
 - Currently focusing on: Computer Vision and AI-driven infrastructure.
 - Goal: To apply my skills in building meaningful solutions in the AI space.
